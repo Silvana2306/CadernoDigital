@@ -9,6 +9,173 @@ STUDY_DATA.push({
   accent: "#B88218",
   accentBg: "#FEF2CC",
   topics: [
+     {
+      id: "port-acentuacao-grafica",
+      title: "Acentuação Gráfica",
+      mindmap: {
+        rootTitle: "Acentuação Gráfica",
+        rootSub: "Lógica da tonicidade, regras gerais, hiatos, acentos diferenciais e as mudanças do Novo Acordo Ortográfico",
+        nodes: [
+          {
+            title: "Conceitos Introdutórios & Lógica da Língua",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Acento Prosódico × Acento Gráfico:</strong> Toda palavra polissílaba tem acento <em>prosódico</em> (a sílaba pronunciada com mais força), mas apenas a <strong>minoria</strong> recebe <em>acento gráfico</em> — agudo (´), circunflexo (^) ou grave (`). No português, uma palavra tem no máximo <strong>um</strong> acento gráfico (o <strong>til ~</strong> indica nasalização, não é acento).",
+              "<strong>A Lógica da Economia:</strong> Cerca de 80% das palavras da língua são paroxítonas terminadas em <em>a(s), e(s), o(s), em, ens</em> — justamente por serem maioria, <strong>não</strong> são acentuadas. O acento serve para marcar as exceções e evitar ambiguidades (ex.: <em>público</em> × <em>publico</em>).",
+              "<strong>Encontros Vocálicos Essenciais:</strong><br>• <em>Ditongo:</em> vogal + semivogal na mesma sílaba — pode ser <strong>crescente</strong> (<em>qua-se</em>), <strong>decrescente</strong> (<em>pai, céu</em>), <strong>aberto</strong> (<em>réu</em>) ou <strong>fechado</strong> (<em>meu</em>).<br>• <em>Hiato:</em> vogais vizinhas separadas em sílabas distintas (<em>sa-ú-de, a-ça-í</em>)."
+            ]
+          },
+          {
+            title: "Regras Gerais de Acentuação (Quadro Comparativo)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Dica de Ouro:</strong> As regras das <strong>oxítonas</strong> e das <strong>paroxítonas</strong> são praticamente opostas — o que acentua uma, em geral, não acentua a outra (ex.: <em>a-mém</em> × <em>i-tem</em>; <em>pa-ra-béns</em> × <em>hí-fens</em>; <em>a-mar</em> × <em>dó-lar</em>)."
+            ],
+            table: [
+              ["Classificação", "Quando Acentuar", "Exemplos e Observações"],
+              ["<strong>Monossílabos Tônicos</strong>", "Terminados em <strong>a(s), e(s), o(s)</strong> e ditongos abertos <strong>éu(s), éi(s), ói(s)</strong>.", "<em>pá, pés, só, céu, réis, rói</em>. (Monossílabos átonos como <em>o, te, na</em> nunca levam acento)."],
+              ["<strong>Oxítonas</strong> (última tônica)", "Terminadas em <strong>a(s), e(s), o(s), em, ens</strong> e ditongos abertos <strong>éu(s), éi(s), ói(s)</strong>.", "<em>so-fá, i-pês, a-pós, al-guém, pa-ra-béns, he-rói</em>. Vale para verbos com pronome: <em>cha-má-lo, compô-la</em>."],
+              ["<strong>Paroxítonas</strong> (penúltima tônica)", "Terminadas em <strong>r, l, n, x, ps, um/uns, on(s), us, i(s), ã(s)</strong> e <strong>ditongo</strong>.", "<em>dó-lar, rép-til, hí-fen, tó-rax, bí-ceps, ál-buns, pró-tons, ví-rus, lá-pis, í-mã, ó-leo</em>."],
+              ["<strong>Proparoxítonas</strong> (antepenúltima)", "<strong>TODAS</strong> são acentuadas, sem exceção.", "<em>pás-sa-ro, e-co-nô-mi-co, ín-gre-me</em>. Atenção às <em>proparoxítonas aparentes</em> (ditongo crescente final): <em>his-tó-ria</em>."]
+            ]
+          },
+          {
+            title: "Regra Especial dos Hiatos (I e U)",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Regra Geral:</strong> Acentuam-se o <strong>I</strong> e o <strong>U</strong> tônicos que formam hiato com a vogal anterior, desde que fiquem <strong>sozinhos na sílaba</strong> ou acompanhados apenas de <strong>S</strong> (ex.: <em>sa-ú-de, sa-í-da, pa-ís, a-ça-í, ba-ús, u-ís-que</em>).",
+              "<strong>Quando NÃO acentuar (Pegadinhas!):</strong><br>• Seguido de outra consoante na mesma sílaba: <em>ju-iz, ra-iz, ru-im, Ra-ul</em>.<br>• Seguido de <strong>NH</strong> na sílaba seguinte: <em>ra-i-nha, ba-i-nha</em>.<br>• Vogais idênticas repetidas: <em>xi-i-ta</em>.<br>• Em paroxítonas, se vierem <strong>após ditongo decrescente</strong>: <em>fei-u-ra, bai-u-ca</em>."
+            ],
+            formula: "Cuidado com os pares: pais (ditongo) × pa-ís (hiato) | sai × sa-í | segui-lo × construí-lo"
+          },
+          {
+            title: "Acentos Diferenciais & Verbos Ter/Vir",
+            tone: "tone-amber",
+            items: [
+              "<strong>Obrigatórios Mantidos:</strong><br>• <strong>pôr</strong> (verbo) × <strong>por</strong> (preposição).<br>• <strong>pôde</strong> (passado) × <strong>pode</strong> (presente).<br>• <strong>quê</strong> (tônico/substantivo/fim de frase) × <strong>que</strong> (átono) e <strong>porquê</strong> (substantivo) × <strong>porque</strong> (conjunção).",
+              "<strong>Verbos TER e VIR (Singular × Plural):</strong><br>• <em>Ele tem / Ele vem</em> (3ª p. singular — sem acento) × <em>Eles <strong>têm</strong> / Eles <strong>vêm</strong></em> (3ª p. plural — circunflexo).",
+              "<strong>Derivados de TER e VIR (detém, contém, convém, intervém):</strong><br>• 3ª p. singular leva <strong>agudo</strong> (<em>ele detém, ele convém</em>).<br>• 3ª p. plural leva <strong>circunflexo</strong> (<em>eles detêm, eles convêm</em>)."
+            ]
+          },
+          {
+            title: "O que o Novo Acordo Ortográfico Tirou",
+            tone: "tone-pink",
+            fullWidth: true,
+            table: [
+              ["Regra Alterada (Paroxítonas)", "Como era antes", "Como fica hoje (Correto)"],
+              ["Ditongos abertos <strong>EI</strong> e <strong>OI</strong> na penúltima sílaba", "idéia, jóia, heróico", "<strong>ideia, joia, heroico</strong> (mas oxítonas mantêm: <em>he-rói, a-néis</em>)"],
+              ["<strong>I</strong> e <strong>U</strong> de hiato após ditongo decrescente", "feiúra, baiúca", "<strong>feiura, baiuca</strong>"],
+              ["Vogais dobradas <strong>OO</strong> e <strong>EE</strong>", "vôo, enjôo, vêem, lêem", "<strong>voo, enjoo, veem, leem</strong>"],
+              ["Acentos diferenciais abolidos", "pêra, pára, pólo, pêlo", "<strong>pera, para, polo, pelo</strong>"]
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Assinale a alternativa em que TODAS as palavras são acentuadas exatamente pela mesma regra de acentuação gráfica:<br>a) país, saúde, café<br>b) hífen, tórax, biquíni<br>c) herói, ideia, chapéu<br>d) lâmpada, público, também<br>e) parabéns, itens, alguém",
+          answer: "b) hífen, tórax, biquíni",
+          steps: "<strong>1. Analisar a alternativa correta (B):</strong><br><em>hí-fen</em> (paroxítona terminada em N), <em>tó-rax</em> (paroxítona terminada em X) e <em>bi-quí-ni</em> (paroxítona terminada em I) seguem todas a regra geral das <strong>paroxítonas</strong>.<br><br><strong>2. Descartar as demais:</strong><br>• (a) <em>país</em> e <em>saúde</em> (hiato) × <em>café</em> (oxítona).<br>• (c) <em>ideia</em> não tem mais acento após o Acordo Ortográfico.<br>• (d) <em>lâmpada/público</em> (proparoxítonas) × <em>também</em> (oxítona).<br>• (e) <em>itens</em> é paroxítona terminada em ENS e não leva acento.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM) Em relação à regra dos hiatos e às normas do Acordo Ortográfico vigente, assinale a alternativa em que a grafia de TODAS as palavras está correta:<br>a) juíz, raiz, rainha, saúde<br>b) açaí, baús, feiura, ruim<br>c) feiúra, uísque, saída, xiíta<br>d) raízes, juízes, raínha, país<br>e) vôo, enjoo, leem, construí-lo",
+          answer: "b) açaí, baús, feiura, ruim",
+          steps: "<strong>1. Verificar cada palavra da alternativa B:</strong><br>• <em>a-ça-í</em> e <em>ba-ús</em>: I e U tônicos em hiato, sozinhos ou com S na sílaba (acentuados).<br>• <em>fei-u-ra</em>: perdeu o acento no Acordo Ortográfico por vir após ditongo decrescente em paroxítona.<br>• <em>ru-im</em>: não leva acento porque o I forma sílaba com M (não está sozinho nem apenas com S).<br><br><strong>2. Identificar os erros nas outras opções:</strong><br><em>juiz</em>, <em>feiura</em>, <em>xiita</em>, <em>rainha</em> e <em>voo</em> não possuem acento.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM) Complete corretamente as lacunas da frase a seguir:<br>'Os documentos que ___ as novas normas ainda não chegaram, mas o diretor ___ que ___ tudo em ordem antes da reunião.'<br>a) contêm – pôde – pôr<br>b) contém – pode – por<br>c) contêm – pode – pôr<br>d) contém – pôde – pôr<br>e) contem – pode – por",
+          answer: "c) contêm – pode – pôr",
+          steps: "<strong>1. Primeira lacuna ('Os documentos...'):</strong><br>Sujeito no plural (3ª pessoa do plural do verbo derivado de <em>ter</em>) ⇒ <strong>contêm</strong> (acento circunflexo).<br><br><strong>2. Segunda lacuna ('o diretor...'):</strong><br>Indica possibilidade no presente (3ª pessoa do singular) ⇒ <strong>pode</strong> (sem acento; <em>pôde</em> seria passado).<br><br><strong>3. Terceira lacuna ('...tudo em ordem'):</strong><br>Verbo no infinitivo (colocar) ⇒ <strong>pôr</strong> (acento diferencial para distinguir da preposição <em>por</em>).<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Por que a palavra 'órfão' tem apenas um acento gráfico, mesmo possuindo acento agudo e til?",
+          highlight: "Porque o til (~) não é acento gráfico, mas um sinal de nasalização",
+          explanation: "Na língua portuguesa, nenhuma palavra pode ter mais de um acento gráfico (agudo, circunflexo ou grave)."
+        },
+        {
+          front: "Por que 'parabéns' leva acento e 'hifens' (plural de hífen) não leva?",
+          highlight: "As regras de oxítonas e paroxítonas são opostas",
+          explanation: "Oxítonas terminadas em ENS são acentuadas (pa-ra-béns); paroxítonas terminadas em ENS não são acentuadas (hi-fens)."
+        },
+        {
+          front: "Quando o I e o U tônicos de um hiato recebem acento gráfico?",
+          highlight: "Quando ficam sozinhos na sílaba ou acompanhados apenas de S",
+          explanation: "Exemplos: sa-ú-de, pa-ís, a-ça-í. Não se acentuam se houver outra consoante (ju-iz, ru-im), NH depois (ra-i-nha) ou ditongo decrescente antes em paroxítona (fei-u-ra)."
+        },
+        {
+          front: "Qual é a diferença de acentuação entre 'herói' e 'heroico' após o Novo Acordo Ortográfico?",
+          highlight: "'Herói' mantém o acento (oxítona); 'heroico' perdeu (paroxítona)",
+          explanation: "O Acordo tirou o acento dos ditongos abertos EI e OI apenas nas paroxítonas (ideia, joia, heroico), mantendo-o nas oxítonas e monossílabos (herói, anéis, céu)."
+        },
+        {
+          front: "Como diferenciar a grafia de 'detém' e 'detêm' (derivados de ter/vir)?",
+          highlight: "Singular = acento agudo (detém); Plural = acento circunflexo (detêm)",
+          explanation: "O mesmo vale para contém/contêm, convém/convêm e intervém/intervêm."
+        },
+        {
+          front: "Quais são os dois principais acentos diferenciais obrigatórios mantidos na ortografia atual?",
+          highlight: "pôr (verbo) × por (preposição) e pôde (passado) × pode (presente)",
+          explanation: "Além dos plurais têm/vêm (e derivados) e das formas tônicas quê/porquê. Já pera, para, pelo e polo perderam o acento."
+        },
+        {
+          front: "O que é uma 'proparoxítona aparente' (ou eventual)?",
+          highlight: "Paroxítona terminada em ditongo crescente que também pode ser separada como proparoxítona",
+          explanation: "Exemplos: his-tó-ria (ou his-tó-ri-a) e re-sis-tên-cia (ou re-sis-tên-ci-a)."
+        },
+        {
+          front: "Por que 'vôo' e 'lêem' não têm mais acento circunflexo?",
+          highlight: "O Novo Acordo aboliu o acento nas terminações dobradas OO e EE",
+          explanation: "As grafias corretas hoje são voo, enjoo, perdoo, leem, veem, creem e deem."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Conceitos Básicos (Lógica da Acentuação)",
+          template: "No português, a grande maioria das palavras é formada por ___ terminadas em a(s), e(s), o(s), em e ens — por isso elas ___ acento gráfico.",
+          answers: ["paroxítonas", "não levam"],
+          distractors: ["proparoxítonas", "sempre levam", "oxítonas"],
+          explanation: "Cerca de 80% da língua corresponde a essas paroxítonas; o acento gráfico serve justamente para diferenciar a minoria."
+        },
+        {
+          type: "Regra dos Hiatos (Exceções)",
+          template: "A palavra 'país' é acentuada porque o 'i' tônico forma hiato acompanhado de 's'; já 'juiz' e 'rainha' não levam acento porque o 'i' é seguido, respectivamente, de ___ na mesma sílaba e de ___ na sílaba seguinte.",
+          answers: ["z", "nh"],
+          distractors: ["s", "ditongo aberto", "vogal repetida"],
+          explanation: "O I/U do hiato só leva acento se ficar sozinho ou com S na sílaba (por isso 'ju-iz' e 'ra-i-nha' não são acentuados)."
+        },
+        {
+          type: "Novo Acordo Ortográfico (Ditongos Abertos)",
+          template: "Com o Novo Acordo Ortográfico, palavras paroxítonas com ditongo aberto como '___' perderam o acento, mas oxítonas como '___' mantiveram a acentuação.",
+          answers: ["ideia", "herói"],
+          distractors: ["hífen", "voo", "ru-im"],
+          explanation: "Os ditongos abertos EI e OI perderam o acento apenas nas paroxítonas (ideia, joia, heroico), permanecendo em oxítonas (herói, anéis)."
+        },
+        {
+          type: "Verbos Derivados de Ter e Vir",
+          template: "Na concordância verbal, escrevemos 'Este remédio ___ vitaminas' (singular), mas 'Estes alimentos ___ ferro' (plural).",
+          answers: ["contém", "contêm"],
+          distractors: ["contem", "tem", "vêm"],
+          explanation: "Derivados de ter/vir recebem acento agudo na 3ª pessoa do singular (contém) e circunflexo na 3ª pessoa do plural (contêm)."
+        },
+        {
+          type: "Acentos Diferenciais",
+          template: "Ontem ela não ___ comparecer à aula, pois precisou ___ os documentos em ordem antes da viagem.",
+          answers: ["pôde", "pôr"],
+          distractors: ["pode", "por", "pára"],
+          explanation: "Pôde (com circunflexo) indica passado; pôr (com circunflexo) é o verbo colocar, diferenciando-se da preposição 'por'."
+        },
+        {
+          type: "Proparoxítonas e Oposição de Regras",
+          template: "Enquanto ___ as proparoxítonas são acentuadas, a palavra 'hífen' leva acento por ser paroxítona terminada em 'n', mas seu plural '___' perde o acento.",
+          answers: ["todas", "hifens"],
+          distractors: ["apenas algumas", "hífens", "parabéns"],
+          explanation: "Todas as proparoxítonas recebem acento; já 'hifens' é paroxítona terminada em ENS e, portanto, não leva acento."
+        }
+      ]
+    },
     {
       id: "port-adverbios",
       title: "Advérbios e Locuções Adverbiais",

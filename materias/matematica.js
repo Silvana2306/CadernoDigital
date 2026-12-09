@@ -37,18 +37,36 @@ STUDY_DATA.push({
 	]
 	},
 	{
-	title: "Pegadinhas de Prova",
+	title: "Potenciação, Radiciação & Notação Científica",
             tone: "tone-pink",
             items: [
+				"<strong>Propriedades de Potência & Raiz:</strong> aᵐ · aⁿ = aᵐ⁺ⁿ | aᵐ ÷ aⁿ = aᵐ⁻ⁿ | (aᵐ)ⁿ = aᵐ·ⁿ <br>Expoente negativo:   a⁻ⁿ = (1 / a)ⁿ<br>Expoente fração:     a^(m/n) = ⁿ√(aᵐ)<br>Cuidado na raiz:     √(a²) = |a|  (ex.: √49 = 7, sempre positivo)",
+				"<strong>Notação Científica </strong> N · 10ˣ, onde 1 ≤ N < 10 e x ∈ ℤ.<br><i>Vírgula anda para a esquerda: expoente aumenta (4.500 = 4,5 · 10³).</i><br><i>Vírgula anda para a direita: expoente diminui (0,0045 = 4,5 · 10⁻³).</i>",
+				]
+				},
+	title: "Sistema Métrico & Conversões <u>(Campeão no ENEM!)</u>",
+          tone: "tone-emerald",
+          table: [
+            ["Grandeza", "Escala de Conversão", "Passo entre casas"],
+            ["Comprimento", "km – hm – dam – <strong>m</strong> – dm – cm – mm", "× 10 (direita) / ÷ 10 (esquerda)"],
+            ["Área", "km² – hm² – dam² – <strong>m²</strong> – dm² – cm² – mm²", "× 100 (direita) / ÷ 100 (esquerda)"],
+            ["Volume", "km³ – hm³ – dam³ – <strong>m³</strong> – dm³ – cm³ – mm³", "× 1.000 (direita) / ÷ 1.000 (esquerda)"],
+            ["Capacidade", "kL – hL – daL – <strong>L</strong> – dL – cL – mL", "× 10 (direita) / ÷ 10 (esquerda)"]
+          ],
+		formula: "<strong>Volume ↔ Capacidade</strong><br>1 cm³ = 1 mL | 1 dm³ = 1 L | 1 m³ = 1.000 L"
             ]
-          }
+          },
+		title: "Produtos notáveis, fatoração e equações",
+		tone: "tone-lilac",
+		items: [
+			"<strong>Produtos Notáveis & Equações:</strong> (a + b)² = a² + 2ab + b² | (a - b)² = a² - 2ab + b² | (a + b)(a - b) = a² - b² (Diferença de quadrados)<br>Equação do 2º Grau (ax² + bx + c = 0):<br>• Bhaskara: Δ = b² - 4ac e x = (-b ± √Δ) / (2a)<br>• Soma e Produto: S = x₁ + x₂ = -b / a e P = x₁ · x₂ = c / a			
         ]
       },
       practice: [
         {
-          question: "Enunciado da questão resolvida aqui.",
-          answer: "Resposta final aqui.",
-          steps: "Resolução passo a passo aqui."
+          question: "Uma cooperativa láctea destinou 4 m³ de leite, do total produzido, para análise em um laboratório da região, separados igualmente em 4.000 embalagens de mesma capacidade. Qual o volume de leite, em mililitro, contido em cada embalagem?",
+          answer: "1.000,0mL",
+          steps: "1. Converter m³ para litros (L):<br>Como 1 m³ = 1.000 L  ⇒  4 m³ = 4 · 1.000 L = 4.000 L<br>2. Dividir pelas 4.000 embalagens:<br> Volume por embalagem = 4.000 L ÷ 4.000 = 1 L<br>3. Converter litros (L) para mililitros (mL):<br>1 L = 1.000 mL"
         }
       ],
       flashcards: [

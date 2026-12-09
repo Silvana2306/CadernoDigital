@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caderno Digital • ENEM &amp; Vestibulares</title>
+  <!-- Google Fonts 100% compatíveis com acentuação em Português BR -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@500;600&family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Efeitos visuais de acerto/erro -->
+  <div id="red-mist-overlay" aria-hidden="true"></div>
+  <canvas id="glitter-canvas" aria-hidden="true"></canvas>
+
+  <!-- ==================== CABEÇALHO ==================== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand-scrapbook" id="brand-home-btn" aria-label="Ir para a página inicial">
+        <span class="cutout c1">Caderno</span>
+        <span class="cutout c2">Digital</span>
+        <span class="cutout-dot">•</span>
+        <span class="cutout c4">ENEM</span>
+      </button>
+
+      <div class="topbar-actions">
+        <span class="stat-pill" id="global-progress-pill">✦ 0/0 tópicos dominados</span>
+
+        <button type="button" class="btn-copy-code" id="copy-html-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="12" height="12" rx="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span id="copy-html-label">Copiar Código HTML</span>
+        </button>
+
+        <button type="button" class="btn-download" id="download-html-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Baixar HTML</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== LAYOUT PRINCIPAL (4 COLUNAS NA HOME) ==================== -->
+  <div class="app-layout is-home">
+
+    <!-- Coluna 1: Quadradinho da esquerda (fora do bloco branco central) -->
+    <aside class="side-note-card left-note" id="home-side-left">
+      <span class="washi-tape" aria-hidden="true"></span>
+      <h3 class="side-note-title">💾 Seu progresso fica só aqui!</h3>
+      <p>Todo o seu desempenho fica salvo <strong>apenas neste navegador</strong>, sem precisar criar conta ou fazer login.</p>
+      <p>Criei este caderno por diversão para os <strong>meus próprios estudos</strong> e decidi compartilhar porque achei que ficou legal! Como um sistema com contas e banco de dados geraria custos para manter no ar, deixei tudo funcionando 100% gratuito direto no seu aparelho.</p>
+      <div class="side-note-callout">
+        <strong>Como levar seus dados:</strong> clique em <strong>Exportar progresso</strong> para baixar um arquivinho (<code>.json</code>). Se trocar de celular/PC ou limpar o navegador, basta clicar em <strong>Importar progresso</strong> e carregar esse arquivo!
+      </div>
+    </aside>
+
+    <!-- Menu lateral (aparece apenas dentro de uma matéria, mostrando 1 matéria por vez) -->
+    <aside class="sidebar">
+      <button type="button" class="home-nav-btn active" id="sidebar-home-btn">
+        <span>🏠</span>
+        <span>Voltar ao Início</span>
+      </button>
+
+      <div class="active-subject-bar">
+        <span class="active-subject-name" id="sidebar-current-subject">🧬 Biologia</span>
+        <button type="button" class="btn-switch-subject" id="toggle-subjects-btn" aria-expanded="false" aria-controls="subject-tabs">⇄ Trocar</button>
+      </div>
+
+      <div class="subject-tabs hidden" id="subject-tabs" role="tablist" aria-label="Matérias"></div>
+
+      <div class="topic-section-label" id="topics-heading">Tópicos</div>
+      <div class="topic-list" id="topic-list"></div>
+    </aside>
+
+    <!-- Coluna 3: Bloco branco principal -->
+    <main class="workspace">
+
+      <!-- ==================== VIEW 0: PÁGINA INICIAL ==================== -->
+      <section id="view-home" class="home-view">
+
+        <div class="inspiration-note">
+          <span class="washi-tape" aria-hidden="true"></span>
+          <p class="inspiration-quote">“Pequenos passos, todos os dias, constroem a sua aprovação.”</p>
+          <p class="inspiration-author">✦ BONS ESTUDOS!</p>
+        </div>
+
+        <section class="home-card">
+          <div class="home-card-header">
+            <h2 class="home-card-title">
+              <span>📊</span>
+              <span>Seu progresso</span>
+            </h2>
+
+            <div class="reset-area">
+              <button type="button" class="btn-ghost-reset" id="reset-progress-btn">Zerar progresso</button>
+              <div class="reset-area hidden" id="reset-confirm-box">
+                <button type="button" class="btn-confirm-yes" id="reset-confirm-yes">Sim, zerar</button>
+                <button type="button" class="btn-confirm-no" id="reset-confirm-no">Cancelar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-box">
+              <div class="metric-value" id="stat-answered">0</div>
+              <div class="metric-label">Respondidas</div>
+            </div>
+            <div class="metric-box good">
+              <div class="metric-value" id="stat-right">0 (0%)</div>
+              <div class="metric-label">Acertos</div>
+            </div>
+            <div class="metric-box bad">
+              <div class="metric-value" id="stat-wrong">0</div>
+              <div class="metric-label">Erros</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-value" id="stat-mastered">0/0</div>
+              <div class="metric-label">Tópicos dominados</div>
+            </div>
+          </div>
+
+          <div class="ratio-wrap">
+            <div class="ratio-labels">
+              <span id="ratio-right-label">Acertos: 0%</span>
+              <span id="ratio-wrong-label">Erros: 0%</span>
+            </div>
+            <div class="ratio-bar" aria-label="Proporção entre acertos e erros">
+              <div class="ratio-fill-right" id="ratio-fill-right" style="width: 0%;"></div>
+              <div class="ratio-fill-wrong" id="ratio-fill-wrong" style="width: 0%;"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-card">
+          <div class="home-card-header">
+            <h2 class="home-card-title">
+              <span>💾</span>
+              <span>Salvar / levar seu progresso</span>
+            </h2>
+          </div>
+          <p class="backup-desc">
+            Seu progresso fica salvo só neste navegador. Para não perder tudo ao trocar de aparelho ou limpar o navegador, exporte um arquivo de backup e importe-o depois onde quiser.
+          </p>
+          <div class="backup-actions">
+            <button type="button" class="btn-secondary" id="export-progress-btn">⬇️ Exportar progresso</button>
+            <button type="button" class="btn-secondary" id="import-progress-btn">⬆️ Importar progresso</button>
+            <input type="file" id="import-progress-input" accept=".json,application/json" class="hidden">
+          </div>
+          <div class="backup-msg hidden" id="backup-msg" role="status" aria-live="polite"></div>
+        </section>
+
+        <section class="home-card">
+          <div class="home-card-header">
+            <h2 class="home-card-title">
+              <span>✨</span>
+              <span>O que vamos estudar agora?</span>
+            </h2>
+          </div>
+
+          <div class="quick-grid">
+            <div class="quick-field">
+              <label class="quick-label" for="quick-subject-select">Escolha a matéria</label>
+              <select class="quick-select" id="quick-subject-select"></select>
+            </div>
+            <div class="quick-field">
+              <label class="quick-label" for="quick-topic-select">Escolha o tópico</label>
+              <select class="quick-select" id="quick-topic-select"></select>
+            </div>
+          </div>
+
+          <div class="quick-actions">
+            <button type="button" class="btn-primary" id="quick-go-mindmap">Abrir Mapa Mental</button>
+            <button type="button" class="btn-secondary" id="quick-go-flashcards">Ir direto aos Flashcards</button>
+            <button type="button" class="btn-secondary" id="quick-go-fillblank">🧩 Jogar Completar</button>
+          </div>
+        </section>
+
+      </section>
+
+      <!-- ==================== VIEW 0.5: MATÉRIA COM ESPAÇO RESERVADO ==================== -->
+      <section id="view-empty-subject" class="empty-subject-card hidden">
+        <div class="empty-subject-icon" id="empty-subject-icon">📚</div>
+        <span class="crumb" id="empty-subject-crumb">ESPAÇO RESERVADO</span>
+        <h2 class="empty-subject-title" id="empty-subject-title">Matéria em preparação</h2>
+        <p class="empty-subject-desc" id="empty-subject-desc">
+          Este espaço já está reservado com a cor de destaque desta matéria. Assim que você enviar os próximos assuntos, os Mapas Mentais, Flashcards, questões resolvidas e desafios de Completar aparecerão aqui!
+        </p>
+        <button type="button" class="btn-secondary" id="empty-back-home-btn">🏠 Voltar para o Início</button>
+      </section>
+
+      <!-- ==================== VIEW 1: ÁREA DO TÓPICO (MAPA MENTAL, FLASHCARDS & COMPLETAR) ==================== -->
+      <div id="view-topic-container" class="hidden">
+        <div class="workspace-header">
+          <div>
+            <div class="crumb" id="workspace-crumb">BIOLOGIA • TÓPICO 1</div>
+            <h1 class="workspace-title" id="workspace-title">Glicídios (Carboidratos)</h1>
+          </div>
+
+          <div class="mode-switcher" role="tablist">
+            <button type="button" class="mode-btn active" id="tab-mindmap" role="tab" aria-selected="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <circle cx="4" cy="6" r="2"></circle>
+                <circle cx="20" cy="6" r="2"></circle>
+                <circle cx="4" cy="18" r="2"></circle>
+                <circle cx="20" cy="18" r="2"></circle>
+                <line x1="9.5" y1="10.5" x2="5.8" y2="7.2"></line>
+                <line x1="14.5" y1="10.5" x2="18.2" y2="7.2"></line>
+                <line x1="9.5" y1="13.5" x2="5.8" y2="16.8"></line>
+                <line x1="14.5" y1="13.5" x2="18.2" y2="16.8"></line>
+              </svg>
+              <span>Mapa Mental</span>
+            </button>
+
+            <button type="button" class="mode-btn" id="tab-flashcards" role="tab" aria-selected="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="3" width="11" height="15" rx="2"></rect>
+                <path d="M4 7v11a2 2 0 0 0 2 2h9"></path>
+              </svg>
+              <span>Flashcards</span>
+            </button>
+
+            <button type="button" class="mode-btn" id="tab-fillblank" role="tab" aria-selected="false">
+              <span>🧩</span>
+              <span>Completar</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CONTAINER 1: MAPA MENTAL -->
+        <section id="view-mindmap" class="mindmap-canvas">
+          <!-- Renderizado dinamicamente via JS -->
+        </section>
+
+        <!-- CONTAINER 2: FLASHCARDS -->
+        <section id="view-flashcards" class="flashcard-stage hidden">
+
+          <!-- Subtela A: Boas-vindas do Baralho -->
+          <div id="fc-welcome-screen" class="fc-welcome">
+            <div class="fc-welcome-top">
+              <svg width="52" height="52" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+                <rect x="8" y="14" width="25" height="33" rx="6" transform="rotate(-11 8 14)" fill="#7B5EA7"></rect>
+                <rect x="19" y="10" width="25" height="33" rx="6" fill="#C3B3D4" stroke="#7B5EA7" stroke-width="1.5"></rect>
+                <path d="M46 31C46 36.2 47.3 37.5 52.5 37.5C47.3 37.5 46 38.8 46 44C46 38.8 44.7 37.5 39.5 37.5C44.7 37.5 46 36.2 46 31Z" fill="#7B5EA7"></path>
+                <path d="M13 8C13 10.2 13.5 10.7 15.7 10.7C13.5 10.7 13 11.2 13 13.4C13 11.2 12.5 10.7 10.3 10.7C12.5 10.7 13 10.2 13 8Z" fill="#D4A73A"></path>
+              </svg>
+              <span class="stat-pill" id="fc-deck-count">8 cartões</span>
+            </div>
+
+            <div class="fc-welcome-header">
+              <h3 id="fc-welcome-title">FLASHCARDS</h3>
+              <p class="fc-welcome-topic" id="fc-welcome-topic">Glicídios (Carboidratos)</p>
+            </div>
+
+            <div class="fc-priority-notice hidden" id="fc-priority-notice">
+              ✦ Cartões que você errou antes aparecem com prioridade para reforçar sua memória!
+            </div>
+
+            <ul class="fc-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="6" y="4" width="11" height="15" rx="2"></rect>
+                  <path d="M9 2h8a2 2 0 0 1 2 2v12"></path>
+                  <path d="M10 9l3 2.5L10 14"></path>
+                </svg>
+                <span><strong>“Cartões-relâmpago”</strong> — teste seus conhecimentos e estimule seu cérebro a pensar de forma mais rápida e instantânea nas respostas.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="8" y1="13" x2="14" y2="13"></line>
+                  <line x1="8" y1="17" x2="12" y2="17"></line>
+                </svg>
+                <span><strong>Tente responder assim que terminar a leitura</strong> — tudo bem não saber de primeira, você sempre pode tentar de novo 😉</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn-primary" id="fc-start-btn">
+              Começar estudo deste tópico
+            </button>
+          </div>
+
+          <!-- Subtela B: Sessão de Estudo -->
+          <div id="fc-study-screen" class="hidden">
+            <div class="fc-progress-row">
+              <div class="fc-segments" id="fc-segments"></div>
+              <span class="fc-counter" id="fc-counter">1/8</span>
+            </div>
+
+            <div class="ornamental-frame" id="card-wrapper">
+              <svg class="ornament-star tl" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L13.8 8.2L20 10L13.8 11.8L12 18L10.2 11.8L4 10L10.2 8.2L12 2Z"></path>
+              </svg>
+              <svg class="ornament-star br" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L13.8 8.2L20 10L13.8 11.8L12 18L10.2 11.8L4 10L10.2 8.2L12 2Z"></path>
+              </svg>
+
+              <div class="perspective-box" id="card-container" tabindex="0" role="button" aria-label="Cartão de estudo. Clique para virar.">
+                <div class="flip-inner" id="card-inner">
+                  <!-- Frente -->
+                  <div class="flip-face flip-front">
+                    <div class="face-top">
+                      <span class="face-pill">Frente</span>
+                      <span class="face-focus-pill hidden" id="card-focus-badge">✦ Revisar com foco</span>
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="7" y="3" width="11" height="15" rx="2"></rect>
+                        <path d="M4 7v11a2 2 0 0 0 2 2h9"></path>
+                      </svg>
+                    </div>
+                    <div class="face-body">
+                      <p class="front-question" id="card-front-text"></p>
+                    </div>
+                    <div class="face-footer">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path><path d="M21 3v5h-5"></path>
+                        <path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path><path d="M8 16H3v5"></path>
+                      </svg>
+                      <span>Ir para o verso</span>
+                    </div>
+                  </div>
+
+                  <!-- Verso -->
+                  <div class="flip-face flip-back">
+                    <div class="face-top">
+                      <span class="face-pill">Verso</span>
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="7" y="3" width="11" height="15" rx="2"></rect>
+                        <path d="M4 7v11a2 2 0 0 0 2 2h9"></path>
+                      </svg>
+                    </div>
+                    <div class="face-body">
+                      <p class="back-highlight" id="card-back-highlight"></p>
+                      <p class="back-explanation" id="card-back-explanation"></p>
+                    </div>
+                    <div class="face-footer">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path><path d="M21 3v5h-5"></path>
+                        <path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path><path d="M8 16H3v5"></path>
+                      </svg>
+                      <span>Ir para a frente</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="fc-actions">
+              <button type="button" class="btn-eval wrong" id="fc-wrong-btn">✕ Errei</button>
+              <button type="button" class="btn-eval right" id="fc-right-btn">✓ Acertei</button>
+            </div>
+
+            <p class="kbd-hint">
+              Atalhos: <kbd>Espaço</kbd> virar • <kbd>←</kbd> Errei • <kbd>→</kbd> Acertei
+            </p>
+          </div>
+
+          <!-- Subtela C: Resultado Final -->
+          <div id="fc-summary-screen" class="fc-summary hidden">
+            <div class="summary-top">
+              <span class="stat-pill">Resultado da Sessão</span>
+              <span class="summary-percent" id="fc-score-percent">0%</span>
+            </div>
+            <h3 class="summary-title" id="fc-score-headline">Você acertou X de Y cartões!</h3>
+            <p class="summary-desc" id="fc-score-feedback"></p>
+
+            <div class="missed-box hidden" id="fc-missed-box">
+              <div class="missed-label">Cartões para revisar (<span id="fc-missed-count">0</span>)</div>
+              <div class="missed-scroll" id="fc-missed-list"></div>
+            </div>
+
+            <div class="summary-btns">
+              <button type="button" class="btn-primary hidden" id="fc-retry-missed-btn">Revisar apenas os que errei</button>
+              <button type="button" class="btn-secondary" id="fc-restart-all-btn">Reiniciar baralho</button>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- CONTAINER 3: JOGUINHO "COMPLETAR" (LACUNAS / FÓRMULAS / CÁLCULOS) -->
+        <section id="view-fillblank" class="fillblank-stage hidden">
+
+          <!-- Subtela A: Desafio Ativo -->
+          <div id="fb-study-screen">
+            <div class="fc-progress-row">
+              <div class="fc-segments" id="fb-segments"></div>
+              <span class="fc-counter" id="fb-counter">1/3</span>
+            </div>
+
+            <div class="fb-card" id="fb-card-wrapper">
+              <div class="fb-header-row">
+                <span class="fb-type-badge" id="fb-type-badge">✦ Conceito-chave</span>
+                <span class="fb-instruction">Arraste ou clique nas opções abaixo</span>
+              </div>
+
+              <div class="fb-sentence-box" id="fb-sentence">
+                <!-- Frase/fórmula com lacunas renderizada via JS -->
+              </div>
+
+              <div>
+                <div class="fb-bank-label">Banco de Opções (cuidado com as pegadinhas!)</div>
+                <div class="fb-bank" id="fb-bank">
+                  <!-- Fichas embaralhadas renderizadas via JS -->
+                </div>
+              </div>
+
+              <div class="fb-feedback hidden" id="fb-feedback"></div>
+
+              <div class="fb-actions" id="fb-actions-initial">
+                <button type="button" class="btn-secondary" id="fb-clear-btn">Limpar lacunas</button>
+                <button type="button" class="btn-primary" id="fb-check-btn">Verificar resposta</button>
+              </div>
+
+              <div class="fb-actions hidden" id="fb-actions-wrong">
+                <button type="button" class="btn-primary" id="fb-retry-btn">Tentar corrigir</button>
+                <button type="button" class="btn-secondary" id="fb-reveal-btn">Ver gabarito e avançar</button>
+              </div>
+
+              <div class="fb-actions hidden" id="fb-actions-next">
+                <button type="button" class="btn-primary" id="fb-next-btn">Próximo desafio →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subtela B: Resultado Final da Rodada -->
+          <div id="fb-summary-screen" class="fc-summary hidden">
+            <div class="summary-top">
+              <span class="stat-pill">🧩 Rodada Concluída</span>
+              <span class="summary-percent" id="fb-score-percent">100%</span>
+            </div>
+            <h3 class="summary-title" id="fb-score-headline">Você acertou 3 de 3 de primeira!</h3>
+            <p class="summary-desc" id="fb-score-feedback"></p>
+
+            <div class="summary-btns">
+              <button type="button" class="btn-primary" id="fb-restart-btn">Jogar novamente</button>
+              <button type="button" class="btn-secondary" id="fb-goto-fc-btn">Ir para Flashcards</button>
+            </div>
+          </div>
+
+        </section>
+      </div>
+
+    </main>
+
+    <!-- Coluna 4: Quadradinho da direita (fora do bloco branco central) -->
+    <aside class="side-note-card cream-tape right-note" id="home-side-right">
+      <span class="washi-tape" aria-hidden="true"></span>
+      <h3 class="side-note-title">✨ Código aberto para você!</h3>
+      <p>Deixei os botões <strong>Copiar Código HTML</strong> e <strong>Baixar HTML</strong> liberados ali no topo de propósito!</p>
+      <p>Eu <strong>não sou profissional</strong> de programação — montei este site inteiro usando <strong>IA</strong> para organizar e facilitar os <strong>meus</strong> estudos.</p>
+      <div class="side-note-callout">
+        Se você gostou da ideia, fique super à vontade para pegar o código, jogar em uma <strong>IA</strong> e adaptar com as suas matérias, cores e resumos! 💜
+      </div>
+    </aside>
+
+  </div>
+
+    <!-- Lista geral das matérias (cada arquivo abaixo adiciona o seu conteúdo aqui) -->
+  <script>const STUDY_DATA = [];</script>
+  <!-- Matérias (1 arquivo por matéria na pasta materias/) -->
+  <script src="materias/biologia.js"></script>
+  <script src="materias/fisica.js"></script>
+  <script src="materias/geografia.js"></script>
+  <script src="materias/portugues.js"></script>
+  <script src="materias/quimica.js"></script>
+  <script src="materias/matematica.js"></script>
+  <script src="materias/redacao.js"></script>
+  <script src="materias/literatura.js"></script>
+  <script src="materias/historia-geral.js"></script>
+  <script src="materias/historia-brasil.js"></script>
+  <script src="materias/historia-arte.js"></script>
+  <script src="materias/filosofia.js"></script>
+  <script src="materias/sociologia.js"></script>
+  <script src="materias/linguas.js"></script>
+  <!-- Motor do site -->
+  <script src="app.js"></script>
+</body>
+</html>

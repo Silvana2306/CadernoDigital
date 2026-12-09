@@ -172,5 +172,180 @@ STUDY_DATA.push({
           explanation: "d = 540 g / 200 cm³ = 2,7 g/cm³. Como 2,7 g/cm³ é menor que 13,6 g/cm³, a peça flutua no mercúrio."
         }
       ]
+    },
+          {
+      id: "qui-separacao-misturas",
+      title: "Separação de Misturas (Análise Imediata I, II e III)",
+      mindmap: {
+        rootTitle: "Análise Imediata",
+        rootSub: "Métodos físicos para separar componentes de misturas heterogêneas e homogêneas — tema campeão nas questões ambientais e industriais do ENEM",
+        nodes: [
+          {
+            title: "Misturas Heterogêneas: Sólido + Sólido (Parte I)",
+            tone: "tone-lilac",
+            fullWidth: true,
+            table: [
+              ["Método", "Propriedade Explorada", "Como Funciona e Exemplo"],
+              ["<strong>Catação</strong>", "Tamanho / aspecto visual", "Separação manual com pinça ou mãos (escolher feijão, triagem de lixo reciclável)."],
+              ["<strong>Peneiração (Tamisação)</strong>", "Tamanho das partículas", "Uso de malha/peneira para reter grãos maiores (areia e pedregulho, farinha)."],
+              ["<strong>Ventilação</strong>", "Densidade (corrente de ar)", "Ar arrasta o sólido menos denso (separar casca de arroz ou amendoim)."],
+              ["<strong>Levigação</strong>", "Densidade (corrente de água)", "Água arrasta o sólido menos denso (garimpo de ouro na bateia)."],
+              ["<strong>Flotação</strong>", "Densidade em líquido intermediário", "Adiciona-se um líquido que não dissolve os sólidos: o menos denso boia e o mais denso afunda (areia + serragem em água)."],
+              ["<strong>Separação Magnética</strong>", "Magnetismo", "Um ímã atrai materiais ferromagnéticos (limalha de ferro + areia; sucata)."],
+              ["<strong>Dissolução Fracionada</strong>", "Solubilidade", "Adiciona-se um solvente que dissolve apenas um dos sólidos; depois filtra-se (sal + areia com água)."],
+              ["<strong>Fusão Fracionada / Sublimação</strong>", "Ponto de fusão / passagem direta S→G", "Aquece-se até um sólido derreter ou sublimar primeiro (iodo + areia; ligas metálicas)."]
+            ]
+          },
+          {
+            title: "Misturas Heterogêneas: Sólido + Líquido e Líquido + Líquido (Parte II)",
+            tone: "tone-emerald",
+            fullWidth: true,
+            table: [
+              ["Método", "Tipo de Mistura", "Propriedade e Aplicação no ENEM"],
+              ["<strong>Filtração Comum / a Vácuo</strong>", "Sólido + Líquido (ou Sólido + Gás)", "Tamanho de partícula (barreira porosa). Ex.: coar café, aspirador de pó; a vácuo usa funil de Büchner para acelerar."],
+              ["<strong>Decantação (Sedimentação)</strong>", "Sólido + Líquido", "Densidade (gravidade deposita o sólido no fundo). Ex.: tanques de decantação na ETA."],
+              ["<strong>Sifonação</strong>", "Sólido + Líquido", "Complementa a decantação: usa um tubo (sifão) para sugar o líquido sobrenadante sem agitar o fundo."],
+              ["<strong>Centrifugação</strong>", "Sólido + Líquido (coloides)", "Densidade acelerada por rotação. Ex.: separar plasma e hemácias do sangue; máquina de lavar."],
+              ["<strong>Funil de Decantação (Bromo)</strong>", "Líquido + Líquido (imiscíveis)", "Imiscibilidade e densidade: abre-se a torneira e o líquido mais denso escoa primeiro (água + óleo)."]
+            ]
+          },
+          {
+            title: "Misturas Homogêneas: Soluções e Gases (Parte III)",
+            tone: "tone-indigo",
+            fullWidth: true,
+            table: [
+              ["Método", "Tipo de Mistura", "Propriedade e Aplicação no ENEM"],
+              ["<strong>Evaporação</strong>", "Sólido + Líquido", "Volatilidade: o líquido evapora lentamente e perde-se para o ar, restando o sólido (salinas)."],
+              ["<strong>Destilação Simples</strong>", "Sólido + Líquido", "Grande diferença de Ponto de Ebulição (PE): vaporiza e condensa o líquido, recuperando ambos (dessalinização)."],
+              ["<strong>Destilação Fracionada</strong>", "Líquido + Líquido", "PEs próximos: usa coluna de fracionamento para separar frações por temperatura (refino do petróleo; álcool + água)."],
+              ["<strong>Cristalização Fracionada</strong>", "Sólidos dissolvidos em líquido", "Diferença de solubilidade: ao evaporar o solvente, o sal menos solúvel cristaliza primeiro."],
+              ["<strong>Liquefação Fracionada</strong>", "Gás + Gás", "Resfria e comprime os gases até virarem líquidos, separando-os depois por destilação fracionada (N₂ e O₂ do ar)."],
+              ["<strong>Cromatografia / Extração</strong>", "Solutos em mistura complexa", "Afinidade (polaridade) por fase estacionária/móvel ou por solvente (separação de pigmentos vegetais; café; óleos)."]
+            ]
+          },
+          {
+            title: "Estação de Tratamento de Água (ETA) — Clássico do ENEM",
+            tone: "tone-amber",
+            items: [
+              "<strong>1. Floculação (Coagulação):</strong> Adição de sulfato de alumínio — Al₂(SO₄)₃ — e cal (CaO) para formar flocos gelatinosos que agregam a sujeira fina.",
+              "<strong>2. Decantação:</strong> A água fica em repouso e os flocos mais densos afundam pela gravidade.",
+              "<strong>3. Filtração:</strong> A água atravessa camadas de cascalho, areia e carvão ativado (que adsorve odores e cor).",
+              "<strong>4. Cloração e Fluoretação:</strong> Adição de cloro (elimina microrganismos) e flúor (prevenção de cáries)."
+            ],
+            formula: "Ordem na ETA: Floculação → Decantação → Filtração → Cloração/Fluoretação"
+          },
+          {
+            title: "Refino do Petróleo & Dicas de Prova",
+            tone: "tone-pink",
+            items: [
+              "<strong>Torre de Destilação Fracionada:</strong> O petróleo aquecido entra na base da torre. Frações com <strong>cadeias menores e menor PE</strong> (gás GLP, gasolina) sobem até o topo; frações com <strong>cadeias maiores e maior PE</strong> (óleo diesel, lubrificantes, asfalto) condensam na base.",
+              "<strong>Atenção à Pegadinha (Sistemas Mistos):</strong> Questões do ENEM costumam combinar vários métodos em sequência (ex.: <em>dissolução fracionada → filtração → destilação simples</em> para separar areia + sal + água)."
+            ]
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "(Estilo ENEM) Em uma Estação de Tratamento de Água (ETA), a água captada de rios contém partículas de argila muito finas em suspensão que não afundam facilmente. Para removê-las com eficiência antes da filtração, realiza-se a adição de sulfato de alumínio e hidróxido de cálcio, seguida de repouso em grandes tanques. Essas duas etapas correspondem, respectivamente, a:<br>a) destilação simples e evaporação.<br>b) floculação e decantação.<br>c) levigação e ventilação.<br>d) centrifugação e catação.<br>e) sublimação e flotação.",
+          answer: "b) floculação e decantação.",
+          steps: "<strong>1. Identificar a função dos reagentes:</strong><br>O sulfato de alumínio com cal forma hidróxido de alumínio gelatinoso, que aglutina as partículas finas em flocos maiores (<strong>floculação</strong>).<br><br><strong>2. Identificar o repouso nos tanques:</strong><br>Com os flocos mais densos, a gravidade faz com que se depositem no fundo do tanque (<strong>decantação</strong>).<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM) Para separar uma mistura sólida formada por limalha de ferro, sal de cozinha (NaCl) e areia fina, recuperando os três componentes isoladamente, a sequência correta de procedimentos laboratoriais é:<br>a) filtração, destilação fracionada e ventilação.<br>b) separação magnética, adição de água (dissolução fracionada), filtração e destilação simples.<br>c) peneiração, funil de decantação e centrifugação.<br>d) catação, liquefação fracionada e evaporação.<br>e) levigação, sublimação e cromatografia.",
+          answer: "b) separação magnética, adição de água (dissolução fracionada), filtração e destilação simples.",
+          steps: "<strong>1. Retirar o ferro:</strong><br>Passa-se um ímã (<strong>separação magnética</strong>) para isolar a limalha de ferro.<br><br><strong>2. Separar sal e areia:</strong><br>Adiciona-se água (<strong>dissolução fracionada</strong>): o sal dissolve e a areia não. Em seguida, faz-se uma <strong>filtração</strong> (a areia fica retida no filtro).<br><br><strong>3. Recuperar o sal:</strong><br>Submete-se a água salgada à <strong>destilação simples</strong> (ou evaporação), isolando o sal sólido.<br><br><strong>Gabarito: B</strong>"
+        },
+        {
+          question: "(Estilo ENEM) O petróleo bruto é uma mistura homogênea complexa de hidrocarbonetos que, nas refinarias, é separado em frações como gás de cozinha (GLP), gasolina, querosene, óleo diesel e asfalto. O processo utilizado e a propriedade física que permite essa separação são, respectivamente:<br>a) filtração a vácuo e diferença de tamanho de partícula.<br>b) decantação e diferença de densidade.<br>c) destilação fracionada e diferença nos pontos de ebulição.<br>d) cristalização fracionada e diferença de solubilidade.<br>e) extração por solvente e diferença de magnetismo.",
+          answer: "c) destilação fracionada e diferença nos pontos de ebulição.",
+          steps: "<strong>1. Classificar a mistura:</strong><br>O petróleo é uma mistura homogênea de vários líquidos miscíveis (hidrocarbonetos).<br><br><strong>2. Relacionar ao método:</strong><br>Misturas homogêneas líquido-líquido são separadas por <strong>destilação fracionada</strong>, explorando os diferentes <strong>pontos de ebulição</strong> de cada fração ao longo da torre.<br><br><strong>Gabarito: C</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença entre ventilação e levigação?",
+          highlight: "Ventilação usa corrente de ar; levigação usa corrente de água",
+          explanation: "Ambas separam sólidos de densidades diferentes (ex.: casca de arroz na ventilação; garimpo de ouro na levigação)."
+        },
+        {
+          front: "Como funciona a flotação para separar dois sólidos (ex.: areia e serragem)?",
+          highlight: "Usa-se um líquido de densidade intermediária que não dissolve nenhum dos sólidos",
+          explanation: "Ao adicionar água, a serragem (menos densa) flutua e a areia (mais densa) afunda."
+        },
+        {
+          front: "Para que serve o funil de decantação (ou funil de bromo)?",
+          highlight: "Separar misturas heterogêneas de líquidos imiscíveis",
+          explanation: "Baseia-se na diferença de densidade: o líquido mais denso fica embaixo e é escoado primeiro pela torneira (ex.: água e óleo)."
+        },
+        {
+          front: "Quando usar centrifugação em vez de decantação comum?",
+          highlight: "Quando as partículas sólidas são muito finas e demoram demais para sedimentar",
+          explanation: "A rotação rápida multiplica a ação da gravidade, separando rapidamente misturas como os componentes do sangue."
+        },
+        {
+          front: "Qual é a diferença entre evaporação e destilação simples?",
+          highlight: "Na evaporação o líquido se perde no ar; na destilação simples ele é condensado e recuperado",
+          explanation: "Ambas separam misturas homogêneas sólido + líquido (como água e sal), mas só a destilação recupera a água pura."
+        },
+        {
+          front: "Como separar os gases nitrogênio (N₂) e oxigênio (O₂) presentes no ar atmosférico?",
+          highlight: "Liquefação fracionada (seguida de destilação fracionada)",
+          explanation: "Resfria-se e comprime-se o ar até ficar líquido; depois aquece-se gradualmente para recolher cada gás em seu ponto de ebulição."
+        },
+        {
+          front: "Na torre de destilação do petróleo, onde saem as frações mais leves (como GLP e gasolina)?",
+          highlight: "No topo da torre (menor ponto de ebulição e cadeias menores)",
+          explanation: "As frações mais pesadas (óleo diesel, graxas e asfalto) têm maior ponto de ebulição e saem na parte inferior."
+        },
+        {
+          front: "Para que serve o carvão ativado nos filtros de uma Estação de Tratamento de Água (ETA)?",
+          highlight: "Adsorver substâncias que causam odor, sabor e cor indesejados",
+          explanation: "Ele atua na etapa de filtração junto com camadas de areia e cascalho."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Misturas Sólido-Sólido (Densidade)",
+          template: "No garimpo artesanal, a corrente de água arrasta a areia mais leve e deixa o ouro mais denso no fundo da bateia — processo chamado de ___; já para separar cascas leves de grãos usando corrente de ar, utiliza-se a ___.",
+          answers: ["levigação", "ventilação"],
+          distractors: ["catação", "sublimação", "filtração"],
+          explanation: "Ambas exploram diferença de densidade: levigação usa água e ventilação usa ar."
+        },
+        {
+          type: "Misturas Líquido-Líquido (Heterogêneas)",
+          template: "Uma mistura heterogênea de água e óleo é separada em laboratório usando um ___, explorando a imiscibilidade e a diferença de ___ entre os dois líquidos.",
+          answers: ["funil de decantação", "densidade"],
+          distractors: ["papel de filtro", "ponto de fusão", "magnetismo"],
+          explanation: "No funil de decantação (de bromo), a água (mais densa) fica na parte inferior e escoa primeiro ao abrir a torneira."
+        },
+        {
+          type: "Misturas Homogêneas (Destilação)",
+          template: "Enquanto a ___ é indicada para separar sal dissolvido em água recuperando o solvente, a ___ é usada no refino do petróleo para separar líquidos miscíveis com pontos de ebulição próximos.",
+          answers: ["destilação simples", "destilação fracionada"],
+          distractors: ["filtração a vácuo", "centrifugação", "flotação"],
+          explanation: "Destilação simples separa sólido + líquido; destilação fracionada usa coluna de fracionamento para separar líquido + líquido."
+        },
+        {
+          type: "Tratamento de Água (ETA)",
+          template: "Na ETA, a adição de sulfato de alumínio promove a ___ das impurezas finas, que em seguida afundam no tanque durante a etapa de ___.",
+          answers: ["floculação", "decantação"],
+          distractors: ["cloração", "destilação", "levigação"],
+          explanation: "Primeiro formam-se flocos maiores (floculação); depois eles sedimentam no fundo pela gravidade (decantação)."
+        },
+        {
+          type: "Separação de Gases (Ar Atmosférico)",
+          template: "Para obter gás oxigênio e gás nitrogênio puros a partir do ar atmosférico (mistura homogênea gasosa), realiza-se a ___, que transforma a mistura em líquido antes de separá-la por ___.",
+          answers: ["liquefação fracionada", "ponto de ebulição"],
+          distractors: ["sublimação", "densidade", "solubilidade"],
+          explanation: "O ar é liquefeito por resfriamento e compressão e depois destilado fracionadamente conforme o ponto de ebulição de cada gás."
+        },
+        {
+          type: "Análise Imediata (Sólidos)",
+          template: "Para separar areia e sal de cozinha misturados, adiciona-se água para dissolver apenas o sal — etapa chamada de ___ — e, em seguida, retém-se a areia no papel por meio de ___.",
+          answers: ["dissolução fracionada", "filtração"],
+          distractors: ["fusão fracionada", "centrifugação", "separação magnética"],
+          explanation: "A dissolução fracionada dissolve apenas o componente solúvel (sal), permitindo reter o insolúvel (areia) na filtração."
+        }
+      ]
     }]
 });

@@ -9,6 +9,170 @@ STUDY_DATA.push({
   accent: "#3B73D1",
   accentBg: "#E3EEFF",
   topics: [
+     {
+      id: "fis-basica",
+      title: "Física Básica",
+      mindmap: {
+        rootTitle: "Física Básica",
+        rootSub: "Grandezas, Potência de 10, Conversões e Trigonometria — A base matemática indispensável para resolver qualquer questão de Física no ENEM",
+        nodes: [
+          {
+            title: "Grandezas Físicas & Proporcionalidade",
+            tone: "tone-lilac",
+            items: [
+              "<strong>Grandeza Escalar:</strong> Fica perfeitamente definida apenas com valor numérico + unidade (ex.: massa, tempo, temperatura, energia, distância).",
+              "<strong>Grandeza Vetorial:</strong> Exige valor numérico + unidade + orientação (direção e sentido) (ex.: força, velocidade, aceleração, deslocamento).",
+              "<strong>Análise de Proporção nas Fórmulas:</strong><br>• <em>Diretamente proporcional:</em> Grandezas no mesmo nível (ambas no numerador). Ex.: em F = m · a, dobrando <em>a</em> (com <em>m</em> fixo), dobra <em>F</em>.<br>• <em>Inversamente proporcional:</em> Uma no numerador e outra no denominador. Ex.: em v = ΔS / Δt, dobrando Δt (com ΔS fixo), <em>v</em> cai pela metade.<br>• <em>Atenção aos expoentes:</em> Na Lei da Gravitação F = G · m₁ · m₂ / d², F é inversamente proporcional ao quadrado da distância (d²). Se <em>d</em> triplica, F fica <strong>9 vezes menor</strong>!"
+            ]
+          },
+          {
+            title: "Potência de 10 & Ordem de Grandeza (OG)",
+            tone: "tone-amber",
+            items: [
+              "<strong>Operações com Potência de 10:</strong><br>• <em>Multiplicação:</em> 10ᵃ · 10ᵇ = 10ᵃ⁺ᵇ (conserva a base e <strong>soma</strong> os expoentes).<br>• <em>Divisão:</em> 10ᵃ ÷ 10ᵇ = 10ᵃ⁻ᵇ (conserva a base e <strong>subtrai</strong> os expoentes).<br>• <em>Potenciação:</em> (10ᵃ)ⁿ = 10ᵃ·ⁿ (conserva a base e <strong>multiplica</strong> os expoentes).<br>• <em>Soma/Subtração:</em> SÓ pode fazer se os expoentes forem <strong>iguais</strong>! Ex.: 90 · 10³ + 4 · 10⁵ = 0,9 · 10⁵ + 4 · 10⁵ = 4,9 · 10⁵.",
+              "<strong>Ordem de Grandeza (OG):</strong> Potência de 10 mais próxima do valor em notação científica (N · 10ˣ, com 1 ≤ N &lt; 10)."
+            ],
+            formula: "<strong>Ponto de corte exponencial: √10 ≈ 3,16</strong><br>Se N &lt; 3,16 ⇒ OG = 10ˣ (mantém o expoente)<br>Se N ≥ 3,16 ⇒ OG = 10ˣ⁺¹ (soma 1 ao expoente; cuidado: -8 + 1 = -7)"
+          },
+          {
+            title: "Sistema Internacional (SI) & Prefixos Métricos",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<strong>Unidades Fundamentais do SI (Mecânica):</strong> Comprimento: <strong>metro (m)</strong> | Massa: <strong>quilograma (kg)</strong> | Tempo: <strong>segundo (s)</strong>."
+            ],
+            table: [
+              ["Prefixo", "Símbolo", "Fator", "Prefixo", "Símbolo", "Fator"],
+              ["giga", "G", "10⁹", "deci", "d", "10⁻¹"],
+              ["mega", "M", "10⁶", "centi", "c", "10⁻²"],
+              ["kilo", "k", "10³", "mili", "m", "10⁻³"],
+              ["hecto", "h", "10²", "micro", "μ", "10⁻⁶"],
+              ["deca", "da", "10¹", "nano", "n", "10⁻⁹"]
+            ]
+          },
+          {
+            title: "Conversões de Unidades (Tempo, Velocidade e Volume)",
+            tone: "tone-emerald",
+            items: [
+              "<strong>Escalas Métricas:</strong><br>• <em>Comprimento (m):</em> cada casa anda × 10 (direita) ou ÷ 10 (esquerda).<br>• <em>Área (m²):</em> cada casa anda × 100 (direita) ou ÷ 100 (esquerda).<br>• <em>Volume (m³):</em> cada casa anda × 1.000 (direita) ou ÷ 1.000 (esquerda)."
+            ],
+            formula: "<strong>Atalhos Essenciais de Física:</strong><br>Tempo: 1 h = 60 min = 3.600 s | 1 min = 60 s<br>Velocidade: km/h —(÷ 3,6)→ m/s | m/s —(× 3,6)→ km/h<br>Capacidade: 1 m³ = 1.000 L | 1 dm³ = 1 L | 1 cm³ = 1 mL"
+          },
+          {
+            title: "Triângulo Retângulo & Trigonometria na Física",
+            tone: "tone-pink",
+            items: [
+              "<strong>Teorema de Pitágoras:</strong> Fundamental para somar vetores perpendiculares (ex.: deslocamentos Norte-Leste ou forças a 90°).<br>• <em>a² = b² + c²</em> (a = hipotenusa, oposta ao ângulo de 90°; b, c = catetos).<br>• <em>Triângulo Pitagórico Clássico (3, 4, 5):</em> Catetos 3 e 4 ⇒ Hipotenusa = 5 (vale para múltiplos: 6, 8, 10 / 9, 12, 15).",
+              "<strong>Relações Trigonométricas (SOH-CAH-TOA):</strong> Muito usadas na decomposição de forças (Plano Inclinado) e lançamento oblíquo.<br>• sen(α) = Cateto Oposto / Hipotenusa<br>• cos(α) = Cateto Adjacente / Hipotenusa<br>• tg(α) = Cateto Oposto / Cateto Adjacente"
+            ],
+            formula: "<strong>Ângulos Notáveis:</strong><br>30°: sen = 1/2 | cos = √3/2 | tg = √3/3<br>45°: sen = √2/2 | cos = √2/2 | tg = 1<br>60°: sen = √3/2 | cos = 1/2 | tg = √3"
+          }
+        ]
+      },
+      practice: [
+        {
+          question: "O coração humano bate, em média, 70 vezes por minuto. Considerando que uma pessoa viva 80 anos (com 1 ano ≈ 365 dias), qual é a Ordem de Grandeza do número total de batimentos cardíacos dessa pessoa ao longo de toda a sua vida?<br>a) 10⁷ | b) 10⁸ | c) 10⁹ | d) 10¹⁰ | e) 10¹¹",
+          answer: "c) 10⁹",
+          steps: "<strong>1. Converter 80 anos para minutos:</strong><br>1 ano = 365 dias · 24 h · 60 min = 525.600 min<br>80 anos = 80 · 525.600 min = 42.048.000 min ≈ 4,2 · 10⁷ min<br><br><strong>2. Multiplicar pelos batimentos por minuto (70 bat/min):</strong><br>Total = 70 · (4,2 · 10⁷) = 294 · 10⁷ batimentos<br><br><strong>3. Escrever em Notação Científica (1 ≤ N &lt; 10):</strong><br>294 · 10⁷ = 2,94 · 10⁹ batimentos<br><br><strong>4. Determinar a Ordem de Grandeza (comparar N = 2,94 com √10 ≈ 3,16):</strong><br>Como 2,94 &lt; 3,16, mantemos o expoente 9 ⇒ OG = 10⁹<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "Para arrastar uma caixa pesada sobre um piso horizontal sem levantá-la, um trabalhador puxa uma corda inclinada de 30° em relação à horizontal, aplicando uma força de intensidade F = 200 N. Sabendo que sen(30°) = 0,50 e cos(30°) ≈ 0,87, qual é a intensidade da componente horizontal da força (Fx), responsável por puxar a caixa para a frente?<br>a) 100 N | b) 140 N | c) 174 N | d) 200 N | e) 230 N",
+          answer: "c) 174 N",
+          steps: "<strong>1. Identificar o triângulo retângulo formado pela força F (hipotenusa):</strong><br>• A componente horizontal (Fx) está 'colada' (adjacente) ao ângulo de 30°.<br>• A componente vertical (Fy) está oposta ao ângulo de 30°.<br><br><strong>2. Aplicar a relação do cosseno:</strong><br>cos(30°) = Cateto Adjacente / Hipotenusa = Fx / F<br><br><strong>3. Substituir os valores e calcular Fx:</strong><br>0,87 = Fx / 200<br>Fx = 200 · 0,87 = 174 N<br><br><strong>Gabarito: C</strong>"
+        },
+        {
+          question: "Pela Segunda Lei de Newton, a força resultante (F) que atua sobre um corpo é dada por F = m · a, e pela Lei da Gravitação Universal, a atração gravitacional entre dois planetas é dada por Fg = G · M · m / d². Se a massa de um planeta (M) for dobrada e a distância (d) entre eles também for dobrada, o que acontece com a força gravitacional (Fg)?<br>a) Fica 4 vezes maior | b) Fica 2 vezes maior | c) Permanece igual | d) Cai pela metade | e) Fica 4 vezes menor",
+          answer: "d) Cai pela metade",
+          steps: "<strong>1. Analisar a fórmula Fg = (G · M · m) / d²:</strong><br>• M está no numerador (expoente 1) ⇒ dobrar M multiplica Fg por 2.<br>• d está no denominador ao quadrado (d²) ⇒ dobrar d divide Fg por 2² = 4.<br><br><strong>2. Combinar os dois fatores na nova força (Fg'):</strong><br>Fg' = (2 / 2²) · Fg = (2 / 4) · Fg = (1 / 2) · Fg<br><br><strong>Conclusão:</strong> A força gravitacional cai pela metade.<br><strong>Gabarito: D</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença fundamental entre uma grandeza escalar e uma grandeza vetorial?",
+          highlight: "Orientação (direção e sentido)",
+          explanation: "Grandezas escalares (massa, tempo) precisam só de valor e unidade; vetoriais (força, velocidade) exigem também direção e sentido."
+        },
+        {
+          front: "Na Ordem de Grandeza de N · 10ˣ, qual é o número de corte que define se somamos +1 ao expoente x?",
+          highlight: "√10 ≈ 3,16",
+          explanation: "Se N < 3,16, mantém 10ˣ. Se N ≥ 3,16, soma 1 ao expoente (10ˣ⁺¹)."
+        },
+        {
+          front: "Como somar ou subtrair dois números escritos em potência de 10 com expoentes diferentes (ex.: 4 · 10⁵ + 90 · 10³)?",
+          highlight: "Igualar os expoentes primeiro",
+          explanation: "Transforme 90 · 10³ em 0,9 · 10⁵ para depois somar os coeficientes: (4 + 0,9) · 10⁵ = 4,9 · 10⁵."
+        },
+        {
+          front: "Quais potências de 10 representam os prefixos mili (m), micro (μ) e nano (n)?",
+          highlight: "m = 10⁻³ | μ = 10⁻⁶ | n = 10⁻⁹",
+          explanation: "Muito comuns em questões de corrente elétrica (mA), cargas elétricas (μC) e ondas (nm)."
+        },
+        {
+          front: "Como converter rapidamente uma velocidade de km/h para m/s (unidade oficial do SI)?",
+          highlight: "Dividir por 3,6",
+          explanation: "Exemplo: 72 km/h ÷ 3,6 = 20 m/s. Para voltar de m/s para km/h, multiplique por 3,6."
+        },
+        {
+          front: "Em uma fórmula como Ec = m · v² / 2, o que acontece com a energia cinética (Ec) se a velocidade (v) triplicar?",
+          highlight: "Fica 9 vezes maior (3²)",
+          explanation: "Como v está elevado ao quadrado, qualquer fator aplicado a v afeta Ec ao quadrado."
+        },
+        {
+          front: "Sem fazer conta de raiz, qual é a hipotenusa de um triângulo retângulo de catetos 6 m e 8 m?",
+          highlight: "10 m",
+          explanation: "É o triângulo pitagórico clássico (3, 4, 5) multiplicado por 2 (6, 8, 10)."
+        },
+        {
+          front: "Em um triângulo retângulo, como calcular o seno e o cosseno de um ângulo α?",
+          highlight: "sen(α) = Oposto / Hipotenusa e cos(α) = Adjacente / Hipotenusa",
+          explanation: "Dica: o cosseno está colado no ângulo!"
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Conversão de Unidades (Velocidade no SI)",
+          template: "Um carro trafega a 108 km/h em uma rodovia. Para converter essa velocidade para a unidade oficial do Sistema Internacional (m/s), devemos ___ por 3,6, obtendo ___.",
+          answers: ["dividir", "30 m/s"],
+          distractors: ["multiplicar", "388,8 m/s", "3 m/s"],
+          explanation: "De km/h para m/s dividimos sempre por 3,6: 108 ÷ 3,6 = 30 m/s."
+        },
+        {
+          type: "Ordem de Grandeza (Notação Científica)",
+          template: "A massa de uma gota d'água é 0,00005 kg, que em notação científica vale 5 · 10⁻⁵ kg. Como o fator 5 é ___, somamos 1 ao expoente (-5 + 1) e obtemos Ordem de Grandeza igual a ___.",
+          answers: ["≥ 3,16", "10⁻⁴ kg"],
+          distractors: ["< 3,16", "10⁻⁶ kg", "10⁻⁵ kg"],
+          explanation: "Como 5 ≥ 3,16, somamos +1 ao expoente negativo (-5 + 1 = -4), resultando em OG = 10⁻⁴ kg."
+        },
+        {
+          type: "Proporcionalidade (Leitura de Fórmulas)",
+          template: "Na fórmula da intensidade do campo elétrico E = k · Q / d², se a distância d entre a carga e o ponto analisado dobrar, a intensidade do campo E ficará ___ vezes ___.",
+          answers: ["4", "menor"],
+          distractors: ["2", "maior", "igual"],
+          explanation: "Como d está no denominador elevado ao quadrado (d²), dobrar a distância divide E por 2² = 4."
+        },
+        {
+          type: "Prefixos do SI (Submúltiplos)",
+          template: "Um capacitor possui capacitância de 20 μF (microfarads). Substituindo o prefixo micro (μ) pela sua potência de 10 correspondente e ajustando para notação científica, temos 20 · ___ F, que equivale a ___.",
+          answers: ["10⁻⁶", "2 · 10⁻⁵ F"],
+          distractors: ["10⁻³", "10⁻⁹", "2 · 10⁻⁷ F"],
+          explanation: "Micro (μ) equivale a 10⁻⁶. Assim, 20 · 10⁻⁶ F = 2 · 10¹ · 10⁻⁶ F = 2 · 10⁻⁵ F."
+        },
+        {
+          type: "Triângulo Retângulo (Vetores Perpendiculares)",
+          template: "Um barco navega 9 km para o Norte e, em seguida, 12 km para o Leste. Como essas direções formam um ângulo de 90°, o deslocamento resultante é a hipotenusa de um triângulo múltiplo do clássico (3, 4, 5) e vale ___, enquanto a distância total percorrida foi de ___.",
+          answers: ["15 km", "21 km"],
+          distractors: ["10 km", "108 km", "3 km"],
+          explanation: "O triângulo (9, 12, 15) é o (3, 4, 5) multiplicado por 3 (deslocamento = 15 km); já a distância total é a soma 9 + 12 = 21 km."
+        },
+        {
+          type: "Trigonometria (Decomposição de Forças)",
+          template: "Ao decompor um vetor velocidade v que forma um ângulo θ com a horizontal, a componente horizontal vx está adjacente ao ângulo e é calculada por v · ___, enquanto a componente vertical vy é calculada por v · ___.",
+          answers: ["cos(θ)", "sen(θ)"],
+          distractors: ["tg(θ)", "1 / cos(θ)", "1 / sen(θ)"],
+          explanation: "A componente colada (adjacente) ao ângulo usa cosseno (vx = v · cos θ), e a oposta usa seno (vy = v · sen θ)."
+        }
+      ]
+    },
     {
       id: "fis-fundamentos",
       title: "Cinemática: Fundamentos, OG e SI",

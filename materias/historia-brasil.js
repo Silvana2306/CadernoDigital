@@ -11,7 +11,7 @@ STUDY_DATA.push({
   topics: [
     {
       id: "hbr-brasil-pre-historia-/-pre-cabralino",
-      title: "Brasil Pré-Cabralino: Povoamento e Povos Indígenas",
+      title: "Brasil Pré história / Pré-Cabralino: Povoamento e Povos Indígenas",
       mindmap: {
         rootTitle: "Brasil Pré-Cabralino",
         rootSub: "Do povoamento da América e sítios arqueológicos à diversidade cultural dos povos originários antes de 1500",

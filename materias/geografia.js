@@ -338,5 +338,6 @@ STUDY_DATA.push({
               "<strong>Fusos Horários do Brasil:</strong> O país possui <strong>4 fusos</strong>, todos a oeste de Greenwich (horas atrasadas): <em>GMT -2</em> (ilhas oceânicas), <em>GMT -3</em> (horário oficial de Brasília), <em>GMT -4</em> (AM, MT, MS, RO, RR) e <em>GMT -5</em> (Acre e oeste do AM)."
             ],
             formula: "360° = 24 h  |  15° = 1 h  |  Leste = + horas  |  Oeste = - horas"
-          }]
+          }
+        ]
 });

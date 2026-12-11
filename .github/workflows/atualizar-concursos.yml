@@ -1,0 +1,36 @@
+name: Atualizar Notícias de Concursos
+
+on:
+  schedule:
+    # Roda todos os dias às 11:00 UTC (08:00 no horário de Brasília)
+    - cron: '0 11 * * *'
+  # Permite rodar manualmente pela aba "Actions" do GitHub para testar
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  buscar-concursos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar arquivos do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Buscar atualizações na API do Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node buscar-noticias.js
+
+      - name: Salvar noticias.json no repositório
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add noticias.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualiza mural de concursos" && git push)

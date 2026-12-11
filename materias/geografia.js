@@ -340,4 +340,110 @@ STUDY_DATA.push({
             formula: "360° = 24 h  |  15° = 1 h  |  Leste = + horas  |  Oeste = - horas"
           }
         ]
+         },
+      practice: [
+        {
+          question: "(Fuvest) Considerando a distância de 6 cm entre dois municípios em um mapa com escala numérica de 1:1.000.000, qual é a distância real, em linha reta, entre eles?<br>a) 0,6 km | b) 6 km | c) 6,6 km | d) 60 km | e) 600 km",
+          answer: "d) 60 km",
+          steps: "<strong>1. Aplicar a fórmula da escala (D = d × E):</strong><br>D = 6 cm × 1.000.000 = 6.000.000 cm.<br><br><strong>2. Converter centímetros para quilômetros (dividir por 100.000 ou cortar 5 zeros):</strong><br>6.000.000 cm ÷ 100.000 = <strong>60 km</strong>.<br><br><strong>Gabarito: D</strong>"
+        },
+        {
+          question: "(ENEM) Em sistemas de sensoriamento remoto por satélite com sensor passivo, a energia solar incide sobre florestas, pastagens, corpos d'água e rodovias, sendo refletida de volta para o satélite. A geração de imagens por meio dessa tecnologia depende diretamente da variação do(a):<br>a) albedo dos corpos físicos.<br>b) profundidade do lençol freático.<br>c) campo de magnetismo terrestre.<br>d) qualidade dos recursos minerais.<br>e) movimento de translação planetária.",
+          answer: "a) albedo dos corpos físicos.",
+          steps: "<strong>1. Identificar o tipo de sensor:</strong><br>O satélite retratado usa um <strong>sensor passivo</strong>, que capta a radiação solar refletida por cada superfície.<br><br><strong>2. Conectar ao conceito físico-geográfico:</strong><br>Cada superfície (floresta, água, asfalto) reflete uma porcentagem diferente de luz solar — essa capacidade de reflexão é chamada de <strong>albedo</strong>.<br><br><strong>Gabarito: A</strong>"
+        },
+        {
+          question: "(Estilo ENEM / Fusos Horários) Os atletas da Bulgária (45° E) estão organizando sua viagem para as Olimpíadas de Tóquio (135° E). Eles partirão no dia 02/07/2021 às 8 horas, em um voo de 11 horas de duração. Que horas os atletas chegarão ao Japão?<br>a) 1 hora do dia 03/07/2021.<br>b) 14 horas do dia 02/07/2021.<br>c) 23 horas do dia 02/07/2021.<br>d) 19 horas do dia 02/07/2021.<br>e) 11 horas do dia 03/07/2021.",
+          answer: "a) 1 hora do dia 03/07/2021.",
+          steps: "<strong>1. Calcular a diferença de longitude (mesmo hemisfério ⇒ subtrai):</strong><br>135° E - 45° E = 90°.<br><br><strong>2. Converter graus em horas (dividir por 15°):</strong><br>90° ÷ 15° = <strong>6 horas</strong>. Como Tóquio está a Leste da Bulgária, somamos (+6 h).<br><br><strong>3. Somar o fuso e o tempo de voo ao horário de saída:</strong><br>8 h (saída) + 6 h (fuso) + 11 h (voo) = 25 h ⇒ 25 - 24 = <strong>1 hora do dia seguinte (03/07/2021)</strong>.<br><br><strong>Gabarito: A</strong>"
+        }
+      ],
+      flashcards: [
+        {
+          front: "Qual é a diferença principal entre a Projeção de Mercator e a Projeção de Peters?",
+          highlight: "Mercator = conforme (preserva formas, eurocêntrica); Peters = equivalente (preserva áreas, terceiro-mundista)",
+          explanation: "Mercator distorce o tamanho das áreas nas altas latitudes (exagerando Europa/Groenlândia); Peters preserva a proporção real das áreas, mas alonga os continentes."
+        },
+        {
+          front: "Qual projeção cartográfica é a mais indicada para representar as altas latitudes (polos) ou mapas geopolíticos com foco em um ponto central?",
+          highlight: "Projeção Plana (ou Azimutal)",
+          explanation: "As distorções aumentam do centro para as bordas; é usada na bandeira da ONU e em mapas de alcance de mísseis."
+        },
+        {
+          front: "Um mapa de escala 1:10.000 tem escala MAIOR ou MENOR do que um mapa de escala 1:1.000.000?",
+          highlight: "Escala MAIOR (1:10.000)",
+          explanation: "Quanto menor o denominador, maior a escala — ou seja, o terreno foi menos reduzido, mostrando uma área menor com muito mais detalhes."
+        },
+        {
+          front: "O que é uma Anamorfose Geográfica?",
+          highlight: "Mapa que deforma o tamanho dos territórios proporcionalmente a uma variável estatística",
+          explanation: "Em vez de respeitar a área real em km², o país ou estado 'incha' ou 'encolhe' conforme dados como PIB, população ou produção de petróleo."
+        },
+        {
+          front: "Em um mapa de curvas de nível, o que indicam linhas muito próximas umas das outras?",
+          highlight: "Relevo íngreme (alta declividade)",
+          explanation: "Significa que a altitude varia rapidamente em uma curta distância horizontal; já linhas afastadas indicam terreno suave ou plano."
+        },
+        {
+          front: "Qual é a diferença entre sensor passivo e sensor ativo no Sensoriamento Remoto?",
+          highlight: "Passivo usa luz solar refletida (albedo); Ativo emite sua própria energia (radar)",
+          explanation: "Sensores ativos (como radares) conseguem mapear a superfície mesmo à noite ou sob densa cobertura de nuvens."
+        },
+        {
+          front: "Quantos graus de longitude correspondem a 1 fuso horário e por quê?",
+          highlight: "15° de longitude",
+          explanation: "Como a Terra tem 360° e leva 24 horas para completar uma rotação, dividimos 360° ÷ 24 h = 15° por hora."
+        },
+        {
+          front: "Ao viajar para Leste, devemos adiantar ou atrasar o relógio?",
+          highlight: "Adiantar (+ horas)",
+          explanation: "Devido à rotação de Oeste para Leste, o Sol nasce primeiro a Leste — portanto, regiões orientais têm horários adiantados."
+        }
+      ],
+      fillblanks: [
+        {
+          type: "Projeções Cartográficas (Mercator × Peters)",
+          template: "A projeção de Mercator é classificada como ___ porque preserva as formas dos continentes, enquanto a projeção de Peters é ___ porque preserva a proporção real das áreas.",
+          answers: ["conforme", "equivalente"],
+          distractors: ["equidistante", "afilática", "azimutal"],
+          explanation: "Conforme = formas preservadas (Mercator); Equivalente = áreas preservadas (Peters)."
+        },
+        {
+          type: "Escala Cartográfica (Relação Inversa)",
+          template: "Quanto menor o denominador de uma escala numérica, ___ é a escala do mapa, o que resulta em uma área mapeada menor e ___ riqueza de detalhes.",
+          answers: ["maior", "maior"],
+          distractors: ["menor", "menor", "igual"],
+          explanation: "Escala grande (ex.: 1:5.000) reduz menos a realidade, permitindo visualizar ruas e construções com alto detalhamento."
+        },
+        {
+          type: "Curvas de Nível (Relevo)",
+          template: "As curvas de nível ligam pontos de igual ___; quando aparecem muito próximas no mapa topográfico, indicam um terreno com ___ declividade.",
+          answers: ["altitude", "alta"],
+          distractors: ["latitude", "baixa", "temperatura"],
+          explanation: "Curvas muito juntas mostram que a altitude muda bruscamente em pouco espaço, caracterizando encostas íngremes."
+        },
+        {
+          type: "Mapas Temáticos (Anamorfose)",
+          template: "Na ___ geográfica, os contornos dos países são deformados proporcionalmente a um indicador (como PIB ou população), abandonando a ___ territorial convencional.",
+          answers: ["anamorfose", "escala"],
+          distractors: ["curva de nível", "longitude", "orientação"],
+          explanation: "A anamorfose prioriza o impacto visual de um dado estatístico em vez do tamanho físico real em km²."
+        },
+        {
+          type: "Geotecnologias (Sensoriamento e SIG)",
+          template: "No sensoriamento remoto, sensores passivos dependem do ___ (reflexão solar) dos objetos na superfície, enquanto o ___ permite cruzar e analisar diversas camadas de dados espaciais em computador.",
+          answers: ["albedo", "SIG"],
+          distractors: ["magnetismo", "GPS", "meridiano"],
+          explanation: "O albedo define como cada alvo reflete a luz solar; o SIG (Sistema de Informação Geográfica) integra e analisa dados georreferenciados."
+        },
+        {
+          type: "Fusos Horários (Cálculo)",
+          template: "Como a Terra gira de Oeste para Leste, cada fuso horário abrange ___ de longitude; ao nos deslocarmos para Leste, devemos ___ horas no relógio.",
+          answers: ["15°", "somar"],
+          distractors: ["30°", "subtrair", "90°"],
+          explanation: "360° ÷ 24 h = 15° por hora; regiões a Leste têm horários adiantados (+ horas)."
+        }
+      ]
+    }
+  ]
 });

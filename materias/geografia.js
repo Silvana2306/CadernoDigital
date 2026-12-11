@@ -314,6 +314,22 @@ STUDY_DATA.push({
               "<strong>Fusos Horários do Brasil:</strong> O país possui <strong>4 fusos</strong>, todos a oeste de Greenwich (horas atrasadas): <em>GMT -2</em> (ilhas oceânicas), <em>GMT -3</em> (horário oficial de Brasília), <em>GMT -4</em> (AM, MT, MS, RO, RR) e <em>GMT -5</em> (Acre e oeste do AM)."
             ],
             formula: "360° = 24 h  |  15° = 1 h  |  Leste = + horas  |  Oeste = - horas"
+          },
+           {
+            title: "Esquema Visual: Superfícies de Projeção",
+            tone: "tone-indigo",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:8px 0;'><svg viewBox='0 0 660 190' style='width:100%; max-width:640px; height:auto; font-family:sans-serif;'><rect x='5' y='5' width='205' height='180' rx='12' fill='#F7F4FC' stroke='#D8CCF0'/><rect x='228' y='5' width='205' height='180' rx='12' fill='#F7F4FC' stroke='#D8CCF0'/><rect x='450' y='5' width='205' height='180' rx='12' fill='#F7F4FC' stroke='#D8CCF0'/><ellipse cx='107' cy='38' rx='42' ry='10' fill='none' stroke='#7E5AA6' stroke-width='2'/><line x1='65' y1='38' x2='65' y2='122' stroke='#7E5AA6' stroke-width='2'/><line x1='149' y1='38' x2='149' y2='122' stroke='#7E5AA6' stroke-width='2'/><ellipse cx='107' cy='122' rx='42' ry='10' fill='none' stroke='#7E5AA6' stroke-width='2'/><circle cx='107' cy='80' r='36' fill='#B7D8F2' stroke='#4A779D' stroke-width='1.8'/><line x1='71' y1='80' x2='143' y2='80' stroke='#D9534F' stroke-width='2' stroke-dasharray='4,2'/><text x='107' y='152' text-anchor='middle' font-size='13' font-weight='bold' fill='#3B2E5A'>CILÍNDRICA</text><text x='107' y='170' text-anchor='middle' font-size='11' fill='#555'>Baixas latitudes (Equador)</text><polygon points='330,22 275,126 385,126' fill='none' stroke='#7E5AA6' stroke-width='2'/><circle cx='330' cy='88' r='34' fill='#B7D8F2' stroke='#4A779D' stroke-width='1.8'/><ellipse cx='330' cy='72' rx='30' ry='6' fill='none' stroke='#D9534F' stroke-width='2' stroke-dasharray='4,2'/><text x='330' y='152' text-anchor='middle' font-size='13' font-weight='bold' fill='#3B2E5A'>CÔNICA</text><text x='330' y='170' text-anchor='middle' font-size='11' fill='#555'>Médias latitudes (Temperada)</text><polygon points='495,52 552,28 610,52 552,76' fill='#ECE3F5' fill-opacity='0.75' stroke='#7E5AA6' stroke-width='2'/><circle cx='552' cy='90' r='34' fill='#B7D8F2' stroke='#4A779D' stroke-width='1.8'/><circle cx='552' cy='56' r='3.5' fill='#D9534F'/><text x='552' y='152' text-anchor='middle' font-size='13' font-weight='bold' fill='#3B2E5A'>PLANA / AZIMUTAL</text><text x='552' y='170' text-anchor='middle' font-size='11' fill='#555'>Altas latitudes (Polos / Centro)</text></svg></div>"
+            ]
+          },
+          {
+            title: "Esquema Visual: Leitura de Curvas de Nível (Isoípsas)",
+            tone: "tone-amber",
+            fullWidth: true,
+            items: [
+              "<div style='text-align:center; padding:8px 0;'><svg viewBox='0 0 640 190' style='width:100%; max-width:620px; height:auto; font-family:sans-serif;'><rect x='5' y='5' width='630' height='180' rx='12' fill='#FFFDF7' stroke='#F0DFB8'/><ellipse cx='310' cy='98' rx='220' ry='68' fill='#F4EAD2' stroke='#B38B4D' stroke-width='1.8'/><ellipse cx='275' cy='98' rx='165' ry='52' fill='#EBD9B4' stroke='#B38B4D' stroke-width='1.8'/><ellipse cx='242' cy='98' rx='112' ry='36' fill='#DFC48F' stroke='#9C7438' stroke-width='1.8'/><ellipse cx='212' cy='98' rx='62' ry='22' fill='#D1AE6E' stroke='#855F26' stroke-width='2'/><text x='212' y='102' text-anchor='middle' font-size='12' font-weight='bold' fill='#3E2A0D'>400 m (Topo)</text><text x='325' y='102' font-size='11' fill='#5C431C'>300 m</text><text x='410' y='102' font-size='11' fill='#5C431C'>200 m</text><text x='492' y='102' font-size='11' fill='#5C431C'>100 m</text><line x1='85' y1='42' x2='148' y2='75' stroke='#C94A4A' stroke-width='2'/><text x='18' y='28' font-size='12' font-weight='bold' fill='#C94A4A'>Linhas muito próximas</text><text x='18' y='44' font-size='11' fill='#555'>Alta declividade (íngreme)</text><line x1='470' y1='42' x2='430' y2='70' stroke='#2E7D5B' stroke-width='2'/><text x='460' y='28' font-size='12' font-weight='bold' fill='#2E7D5B'>Linhas afastadas</text><text x='460' y='44' font-size='11' fill='#555'>Baixa declividade (suave)</text></svg></div>"
+            ]
           }
         ]
       },

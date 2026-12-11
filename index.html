@@ -47,6 +47,52 @@
       </div>
     </div>
   </header>
+  <!-- MURAL DE CONCURSOS (INÍCIO) -->
+<section id="mural-concursos" style="max-width: 900px; margin: 20px auto; padding: 16px; border-radius: 12px; background: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.08); font-family: sans-serif;">
+  <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 14px;">
+    <h2 style="margin: 0; font-size: 1.2rem; color: #1f2937;">📢 Radar de Concursos</h2>
+    <span id="data-atualizacao-concursos" style="font-size: 0.8rem; color: #6b7280;">Carregando...</span>
+  </div>
+  <div id="lista-concursos" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px;">
+    <!-- Os cards serão preenchidos automaticamente aqui -->
+  </div>
+</section>
+
+<script>
+  async function carregarMuralConcursos() {
+    const listaEl = document.getElementById('lista-concursos');
+    const dataEl = document.getElementById('data-atualizacao-concursos');
+
+    try {
+      // O parâmetro ?t= evita que o navegador mostre cache antigo
+      const resposta = await fetch(`./noticias.json?t=${Date.now()}`);
+      if (!resposta.ok) throw new Error('Arquivo noticias.json ainda não gerado.');
+
+      const dados = await resposta.json();
+      dataEl.textContent = `Atualizado em: ${dados.atualizadoEm}`;
+
+      listaEl.innerHTML = dados.itens.map(item => `
+        <div style="border: 1px solid #e5e7eb; border-radius: 8px; padding: 12px; background: #f9fafb;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+            <strong style="color: #111827; font-size: 0.95rem;">${item.orgao}</strong>
+            <span style="background: #dbeafe; color: #1e40af; font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; font-weight: 600;">
+              ${item.status}
+            </span>
+          </div>
+          <p style="margin: 0; font-size: 0.85rem; color: #374151; line-height: 1.4;">
+            ${item.resumo}
+          </p>
+        </div>
+      `).join('');
+    } catch (erro) {
+      dataEl.textContent = 'Aguardando primeira execução';
+      listaEl.innerHTML = '<p style="color: #6b7280; font-size: 0.9rem;">Nenhuma atualização gerada ainda. Rode o workflow no GitHub Actions para preencher o mural.</p>';
+    }
+  }
+
+  carregarMuralConcursos();
+</script>
+<!-- MURAL DE CONCURSOS (FIM) -->
 
   <!-- ==================== LAYOUT PRINCIPAL (4 COLUNAS NA HOME) ==================== -->
   <div class="app-layout is-home">
